@@ -133,7 +133,23 @@ python -m unittest discover -s tests -v
 
 ## Project Status
 
+## Project Team
+
+This project was collaboratively developed by:
+
+| Name | GitHub Profile |
+|---|---|
+| Sneha Basavaraja Badigera | [GitHub](https://github.com/sneha292006badigera-svg) |
+| Akshaya CH | [GitHub](https://github.com/akshayach857-hub) |
+| Saniya Mithaigar | [GitHub](https://github.com/Saniya06M) |
+
+## Project Status
+
 Core application features and automated tests have been implemented. Further improvements are planned.
+
+---
+
+**Developed collaboratively as a student project.**
 
 ---
 
