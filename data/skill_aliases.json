@@ -1,0 +1,45 @@
+
+{
+    "javascript": [
+        "js",
+        "java script"
+    ],
+
+    "machine learning": [
+        "ml",
+        "machine-learning"
+    ],
+
+    "artificial intelligence": [
+        "ai",
+        "artificial-intelligence"
+    ],
+
+    "postgresql": [
+        "postgres",
+        "postgre sql"
+    ],
+
+    "c++": [
+        "cpp"
+    ],
+
+    "c#": [
+        "c sharp"
+    ],
+
+    "scikit-learn": [
+        "sklearn",
+        "scikit learn"
+    ],
+
+    "node.js": [
+        "nodejs",
+        "node js"
+    ],
+
+    "object oriented programming": [
+        "oops",
+        "oop"
+    ]
+}
